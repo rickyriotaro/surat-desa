@@ -1,0 +1,36 @@
+<?php
+
+return [
+    'after' => ':Attribute tidak wajar.',
+    'before' => ':Attribute harus sebelum :date.',
+    'between' => ['numeric' => ':Attribute harus antara :min dan :max.'],
+    'confirmed' => 'Ulangi password dengan isi yang sama.',
+    'current_password' => 'Password lama salah.',
+    'date_format' => 'Pilih :attribute yang benar.',
+    'different' => ':Attribute harus berbeda dari password lama.',
+    'digits' => ':Attribute harus :digits angka.',
+    'digits_between' => ':Attribute harus :min sampai :max angka.',
+    'dimensions' => 'Ukuran gambar maksimal 2000 x 2000 piksel.',
+    'email' => 'Tulis email yang benar.',
+    'file' => 'Pilih file yang benar.',
+    'uploaded' => ':Attribute gagal diunggah. Coba file yang lebih kecil.',
+    'in' => 'Pilih :attribute dari daftar.',
+    'integer' => ':Attribute harus berupa angka.',
+    'max' => ['string' => ':Attribute maksimal :max karakter.', 'file' => 'Ukuran file maksimal :max KB.'],
+    'mimes' => 'File harus berjenis :values.',
+    'min' => ['string' => ':Attribute minimal :min karakter.'],
+    'password' => [
+        'letters' => ':Attribute harus memuat huruf.',
+        'numbers' => ':Attribute harus memuat angka.',
+    ],
+    'regex' => ':Attribute memuat karakter yang tidak diperbolehkan.',
+    'required' => ':Attribute wajib diisi.',
+    'string' => ':Attribute harus berupa teks.',
+    'unique' => ':Attribute sudah dipakai.',
+    'attributes' => [
+        'nama' => 'nama', 'username' => 'username', 'password' => 'password',
+        'nama_desa' => 'nama desa', 'alamat_kantor' => 'alamat kantor', 'kode_pos' => 'kode pos',
+        'jam_layanan' => 'jam layanan', 'kepala_desa' => 'nama kepala desa',
+        'format_nomor' => 'format nomor', 'nama_jenis' => 'nama surat', 'kode_nomor' => 'kode', 'judul' => 'judul', 'isi' => 'isi', 'kategori' => 'kategori', 'gambar' => 'gambar',
+    ],
+];

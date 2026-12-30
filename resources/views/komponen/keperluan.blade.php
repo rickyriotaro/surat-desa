@@ -1,0 +1,1 @@
+@include('komponen.isian', ['nama' => 'keperluan', 'label' => 'Keperluan', 'jenis' => 'textarea', 'baris' => 2, 'nilai' => $p->keperluan, 'petunjuk' => 'Contoh: persyaratan pendaftaran sekolah', 'lebar' => true, 'atribut' => ['maxlength' => 255]])

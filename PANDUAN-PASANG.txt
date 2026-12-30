@@ -1,0 +1,45 @@
+PANDUAN PASANG SISTEM PELAYANAN SURAT DESA TELUK LANCAR
+=======================================================
+
+YANG DIBUTUHKAN
+- Laragon atau XAMPP dengan PHP 8.2 ke atas dan MySQL.
+- Cek versi PHP di terminal: php -v
+- Composer dan internet TIDAK diperlukan, semua sudah ada di folder ini.
+
+LANGKAH PASANG
+1. Ekstrak ZIP ini.
+   Laragon: taruh foldernya di C:\laragon\www
+   XAMPP  : taruh foldernya di C:\xampp\htdocs
+2. Nyalakan MySQL.
+3. Buka phpMyAdmin atau HeidiSQL, lalu buat database baru bernama:
+   surat_desa
+4. Pilih database surat_desa, lalu impor file:
+   database\surat_desa.sql
+5. Buka terminal di folder surat-desa, lalu jalankan:
+   php artisan serve
+6. Buka di browser:
+   Warga  : http://127.0.0.1:8000
+   Petugas: http://127.0.0.1:8000/masuk
+
+USERNAME
+- admin
+- operator
+Password diberikan terpisah oleh pembuat sistem.
+Lupa password: jalankan "php artisan petugas:reset-password admin"
+(ganti admin dengan operator kalau perlu).
+
+PENTING
+- JANGAN ubah atau hapus baris APP_KEY di file .env.
+  NIK, alamat, dan nomor HP di database dikunci dengan kode itu.
+  Kalau berubah, data tersebut tidak bisa dibaca lagi.
+- JANGAN menjalankan "php artisan migrate:fresh". Perintah itu menghapus semua data.
+- Jangan unggah file .env ke GitHub atau membagikannya ke orang lain.
+
+KALAU ADA MASALAH
+- "Access denied for user root": isi DB_PASSWORD di file .env sesuai password MySQL.
+- "Unknown database": database surat_desa belum dibuat (langkah 3).
+- "Connection refused": MySQL belum menyala.
+- "Your Composer dependencies require a PHP version": PHP kurang dari 8.2.
+- Halaman "Terjadi kesalahan": lihat penyebabnya di folder storage\logs.
+
+Penjelasan alur, letak kode SR-01 sampai SR-11, dan cara mengubah surat ada di README.md.
